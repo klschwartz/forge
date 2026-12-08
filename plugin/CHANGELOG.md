@@ -1,5 +1,15 @@
 # @tylertech/forge-plugin
 
+## 1.9.0
+
+### Documentation
+
+- b48ce29: **layout**: add the detail page pattern, and end breadcrumb trails with the current page
+- e928a5e: **landing-page-layout**: add landing page layout guidance
+- 19fb6a8: **expansion-panel**: document keyboard handling, `forge-ignore` scope and interactive content, with new header actions and interactive content block examples
+- ea278c9: **mcp-server**: move the Claude Code plugin to its own page and show client setup in tabs
+- ea278c9: **mcp-server**: recommend the hosted remote MCP server, with the plugin as the option for enforcing the Forge workflow in Claude Code
+
 ## 1.8.0
 
 ### Features

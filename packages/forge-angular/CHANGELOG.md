@@ -1,5 +1,11 @@
 # v9.1.0 (Tue Jul 28 2026)
 
+## 9.6.0
+
+### Features
+
+- e928a5e: **landing-page-layout**: add `ForgeLandingPageLayoutModule` for `forge-landing-page-layout`
+
 ## 9.5.0
 
 ### Features

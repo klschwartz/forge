@@ -1,5 +1,17 @@
 # @tylertech/forge
 
+## 3.29.0
+
+### Features
+
+- e928a5e: **landing-page-layout**: migrate landing page layout component from forge-extended
+
+  Import it from its own subpath: `import '@tylertech/forge/landing-page-layout';`
+
+### Bug Fixes
+
+- 19fb6a8: **expansion-panel**: let Enter and Space activate interactive elements nested in the trigger instead of toggling the panel, and stop a `forge-button` trigger from toggling twice on Space
+
 ## 3.28.0
 
 ### Features
@@ -7,9 +19,11 @@
 - 024be8b: **app-launcher**: add `loaded` to show an empty state when there are no apps
 
   Empty `relatedApps` and `allApps` still show the loading skeleton by default. Set `loaded` once your request finishes, and if both lists are empty the launcher shows "No applications found" (the `empty-state-text` slot) instead of loading forever.
+
 - db8aac5: list the allowed values of attributes and properties in the custom elements manifest
 
   Attributes and properties typed with a type alias, such as `forge-stepper`'s `layout-mode` (`StepperLayoutMode`), now include a `parsedType` with the values it allows (`'fixed' | 'clustered'`). `vscode.html-custom-data.json` uses these to suggest attribute values in VS Code instead of the type name. The existing `type` field is unchanged.
+
 - 8dcca2e: **tree**: add `dense` to render tree items with a reduced height and smaller text
 - 8dcca2e: **tree**: add `reorderable` to let users move items within the tree, including into other parents, by dragging or with Alt + Arrow keys
 
